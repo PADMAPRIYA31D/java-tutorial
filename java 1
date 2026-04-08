@@ -1,0 +1,91 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+/*
+class Main {
+    public static void main(String[] args) {
+        int num=123,reverse=0;
+        while (num!=0){
+            int digit=num%10;
+            reverse=reverse*10+digit;
+            num=num/10;
+        }
+        if (reverse==num){
+            System.out.println("palindrome");
+        }
+        else{
+            System.out.println("not" );
+        }        
+    }
+}
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        int n,sum=0;
+        Scanner sc=new Scanner(System.in);
+        n=sc.nextInt();
+        while(n!=0){
+            int digit=n%10;
+            sum=digit+sum;
+            n=n/10;
+        }
+        System.out.println(sum);
+    }
+}
+
+import java.util.Scanner;
+import java.util.ArrayList;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int sum=0;
+        int temp =n;
+        while(n!=0){
+            int digit=n%10;
+            sum=(digit*digit*digit)+sum;
+            n=n/10;
+        }
+    System.out.println(sum);
+    }
+}
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        
+        int a=0,b=1;
+        for( int i=1;i<=n;i++){
+            System.out.println(a);
+            int c=a+b;
+            a=b;
+            b=c;
+        }
+        
+    }
+}
+*/
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        boolean isPrime=true;
+        if (n<=1){
+           isPrime=false; 
+        }else{
+            for(int i=2;i<=n*n;i++){
+                if(n%i==0){
+                    isPrime=false;
+                }
+            }
+        }
+        if (isPrime){
+            System.out.println("prime");
+        }else{
+            System.out.println("not");
+        }
+    }
+}
